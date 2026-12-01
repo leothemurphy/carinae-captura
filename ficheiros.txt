@@ -1,0 +1,17 @@
+usr/local/bin/carinae-captura
+usr/local/bin/carinae-escolher
+usr/local/share/applications/carinaeos-captura.desktop
+usr/local/share/carinaeos/captura/Editor.qml
+usr/local/share/carinaeos/captura/EscolherCor.qml
+usr/local/share/carinaeos/captura/Gravando.qml
+usr/local/share/carinaeos/captura/Selecao.qml
+usr/local/share/carinaeos/captura/captura.py
+usr/local/share/icons/hicolor/128x128/apps/carinaeos-captura.png
+usr/local/share/icons/hicolor/16x16/apps/carinaeos-captura.png
+usr/local/share/icons/hicolor/22x22/apps/carinaeos-captura.png
+usr/local/share/icons/hicolor/24x24/apps/carinaeos-captura.png
+usr/local/share/icons/hicolor/256x256/apps/carinaeos-captura.png
+usr/local/share/icons/hicolor/32x32/apps/carinaeos-captura.png
+usr/local/share/icons/hicolor/48x48/apps/carinaeos-captura.png
+usr/local/share/icons/hicolor/64x64/apps/carinaeos-captura.png
+usr/local/share/icons/hicolor/scalable/apps/carinaeos-captura.svg
